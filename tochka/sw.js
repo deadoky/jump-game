@@ -1,4 +1,4 @@
-const prefix='nikita-tochka-',cacheName=prefix+'58b7809c359b'
+const prefix='nikita-tochka-',cacheName=prefix+'5508f4deae6f'
 const home=self.registration.scope,manifest=home+'manifest.webmanifest'
 self.addEventListener('install',event=>{
  event.waitUntil((async()=>{
